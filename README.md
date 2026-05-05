@@ -13,7 +13,7 @@
 **The most complete, modern, free online whiteboard — built in a single HTML file.**  
 No backend. No login. No dependencies. Just open and draw.
 
-[🚀 Live Demo](#) · [📦 Download](#installation) · [🐛 Report Bug](#contact) · [✨ Request Feature](#contact)
+[🚀 Live Demo](https://imranbru99.github.io/sketchsync-whiteboard/) · [📦 Download](https://github.com/imranbru99/sketchsync-whiteboard) · [🐛 Report Bug](https://imrandev.bd/contact) · [✨ Request Feature](https://imrandev.bd/contact) · [✨ Youtube Video](https://youtu.be/9uyPE2j9DQA)
 
 </div>
 
